@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@plugin "daisyui";
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f4f4f5;
+  font-family: Inter, system-ui, sans-serif;
+}
